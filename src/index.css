@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Quicksand:wght@400..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Fredoka", "Quicksand", ui-sans-serif, system-ui, sans-serif;
+  --font-fredoka: "Fredoka", sans-serif;
+  --font-quicksand: "Quicksand", sans-serif;
+  
+  --color-pastel-blue: #A7D8FF;
+  --color-pastel-pink: #FFC6E5;
+  --color-pastel-yellow: #FFF4A3;
+  --color-pastel-green: #B8F5B8;
+  --color-pastel-purple: #DCC6FF;
+  --color-pastel-orange: #FFD1A9;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #EAF8FF;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Custom animation keyframes for gentle floating and swaying */
+@keyframes sway {
+  0%, 100% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(20px);
+  }
+}
+
+@keyframes gentle-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-sway {
+  animation: sway 4s ease-in-out infinite;
+}
+
+.animate-gentle {
+  animation: gentle-bounce 3s ease-in-out infinite;
+}
+

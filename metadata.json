@@ -1,0 +1,6 @@
+{
+  "name": "Bubble Pop Adventure",
+  "description": "A calm, sensory-friendly, bubble-popping game designed for autistic children, featuring gentle animations, rewarding badges, and interactive sounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
